@@ -6,7 +6,6 @@ type NavigatorProps = {
 export const Navigator = (props: NavigatorProps) => {
     return (
         <>
-        <div className="container-fluid page-body-wrapper">
             <nav className="sidebar sidebar-offcanvas" id="sidebar">
                 <ul className="nav">
                     <li className="nav-item nav-category">Main Menu</li>
@@ -25,7 +24,6 @@ export const Navigator = (props: NavigatorProps) => {
                         </a>
                     </li>
                 </ul>
-        </nav>
-        </div>
+            </nav>
         </>    )
 }
