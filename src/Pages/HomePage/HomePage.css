@@ -1,0 +1,11 @@
+
+
+const HomePage = (props: GreetProps) => {
+    return (
+        <div>
+            Hi {props.name}
+        </div>
+    );
+}
+
+export default HomePage
