@@ -8,6 +8,7 @@ import { Header } from './Components/Header';
 import { HomePage } from './Pages/HomePage/HomePage';
 import { MyProfilePage } from './Pages/MyProfile/MyProfile';
 import { Routes, Route } from 'react-router-dom';
+import { Footer } from './Components/Footer';
 
 function App() {
   return (
@@ -19,6 +20,8 @@ function App() {
             <Route path="/" element={<HomePage title="Home Page" />} />
             <Route path="/my-profile" element={<MyProfilePage title="My Profile Page" />} />
           </Routes>
+          
+        <Footer systemVersion={'V4.0.6'} />
         </div>
       </div>
 

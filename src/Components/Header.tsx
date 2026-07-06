@@ -17,9 +17,12 @@ export const Header = (props: HeaderProps) => {
              </button>
          </div>
          <div>
-             <a className="navbar-brand brand-logo">
+            <Link to="/">
+            <a className="navbar-brand brand-logo">
                  <img src={logo} alt="logo" />
              </a>
+            </Link>
+             
          </div>
      </div>
      <div className="navbar-menu-wrapper d-flex align-items-top">
@@ -33,7 +36,7 @@ export const Header = (props: HeaderProps) => {
           </ul>
         <ul className="navbar-nav ms-auto">
             <li className="nav-item">
-                <Link className="nav-link" to="/my-profile">
+                <Link to="/my-profile" className="nav-link">
                     <i className="fa fa-user" aria-hidden="true"></i>
                     My Profile
                 </Link>
